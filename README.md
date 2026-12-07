@@ -25,6 +25,7 @@
 | 入口 | 内容 |
 |---|---|
 | [结果图表](#结果与验证) | LP/LEP 对照视频、关键指标表 |
+| [数字来源](results/README.md) | 每个数字从哪来、哪些拿不出原始文件（必读） |
 | [复现步骤](#复现步骤) | 三条命令复跑，含踩坑说明 |
 | [文档](docs/) | 论文**中文全译 13 页 PDF**、精读笔记、思维导图 |
 | [已知问题](ROADMAP.md) | 哪些没完成、后面怎么迭代 |
@@ -61,9 +62,13 @@ locomposition-repro/
 ├── AI_USAGE.md                   # AI 辅助说明（如实披露）
 ├── scripts/
 │   └── run_batch.sh              # 两组串行训练，可直接复跑
+├── CITATION.cff                  # 引用信息（优先引原论文）
 ├── patches/
-│   └── patch_viewer.py           # 修 headless 下 CaTEnv 缺 scene 的崩溃
+│   ├── patch_viewer.py           # 修 headless 下 CaTEnv 缺 scene 的崩溃
+│   └── budget_600it.sh           # 课程预算 5000→600 it 的可复跑脚本（幂等）
 ├── results/
+│   ├── metrics.csv               # 六行关键指标 + 来源说明列
+│   ├── README.md                 # ⚠️ 这些数字是哪来的、能证明什么、不能证明什么
 │   ├── figures/lp-vs-lep.png     # 并排对比
 │   └── videos/
 │       ├── lp-rough-terrain.mp4  # 26 s / 1280×720 / 50 fps
@@ -95,7 +100,7 @@ python patches/patch_viewer.py
 
 不打这个补丁，headless 训练会**静默退出**（EXIT=0、无 traceback）。原因是 `scripts/clean_rl/train.py` 无条件设置 `env_cfg.viewer.*`，而 headless 下 `CaTEnv` 没有 `scene` 属性。补丁就是把那几行包进 `if not args_cli.headless:`。
 
-### 2. 缩短课程预算
+### 2. 缩短课程预算（脚本：[patches/budget_600it.sh](patches/budget_600it.sh)）
 
 `exts/.../loco.../loco..._env_cfg.py`：
 

@@ -1,0 +1,7 @@
+variant,seed,num_envs,num_iterations,metric,value,unit,note
+LEP,46,2048,600,Episode_Reward/track_lin_vel_xy_direct,0.2157,-,"训练结束时 console 汇总；与论文口径一致（任务奖励，只含速度跟踪）"
+LEP,46,2048,600,Episode_Constraint_violation/joint_torque,11.253,-,"关节力矩约束违反量的每集平均（CaT 终止概率的输入）"
+LEP,46,2048,600,Episode_Reward/minimize_power,-0.36779,-,"机械功率惩罚项为负，说明该项正在生效"
+LP,46,2048,600,Episode_Reward/track_lin_vel_xy_direct,0.2162,-,"同口径"
+LP,46,2048,600,Episode_Constraint_violation/joint_torque,18.001,-,"同口径"
+LP,46,2048,600,Episode_Reward/minimize_power,0.0,-,"LP 变体不加能量项，恒为 0"

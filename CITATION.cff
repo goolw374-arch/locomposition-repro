@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "如果这个复现仓库对你有帮助，请优先引用原论文；仓库本身可以引 software 条目。"
+title: "LoComposition 复现：LEP vs LP 两组对照（Isaac Lab / Go2 粗糙地形）"
+type: software
+authors:
+  - family-names: "张文豪"
+    given-names: ""
+    affiliation: "安徽大学 人工智能学院"
+repository-code: "https://github.com/goolw374-arch/locomposition-repro"
+url: "https://github.com/goolw374-arch/locomposition-repro"
+license: MIT
+abstract: >-
+  在 Isaac Lab 中对 LoComposition（CoRL 2026）做小规模复现：修正官方代码在
+  headless 下的 viewer 崩溃，把课程预算从 5000 次迭代缩到 600 次，训练
+  LEP 与 LP 两组策略并在同一场景、同一步数下比较任务奖励与关节力矩约束违反量。
+keywords:
+  - quadruped locomotion
+  - reinforcement learning
+  - Isaac Lab
+  - MuJoCo
+  - reproduction
+
+preferred-citation:
+  type: article
+  title: "LoComposition: Terrain-Adaptive Energy-Efficient Quadruped Locomotion without Gait Priors"
+  authors:
+    - family-names: "Kordos"
+      given-names: "Loukas"
+    - family-names: "Franz"
+      given-names: "Leonard T."
+    - family-names: "Rappenecker"
+      given-names: "Simon"
+    - family-names: "Hausdörfer"
+      given-names: "Oliver"
+    - family-names: "Schoellig"
+      given-names: "Angela P."
+    - family-names: "Kolev"
+      given-names: "Pavel"
+    - family-names: "Martius"
+      given-names: "Georg"
+  year: 2026
+  journal: "arXiv preprint"
+  doi: "10.48550/arXiv.2606.15896"
+  url: "https://arxiv.org/abs/2606.15896"
+  notes: "CoRL 2026；作者单位：TUM、图宾根大学、Hertie 临床脑研究所、马普智能系统研究所"
