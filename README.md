@@ -1,3 +1,13 @@
+<!-- study-only-notice -->
+> [!IMPORTANT]
+> **学习用途声明 / Study-Only Notice**
+>
+> 本仓库仅用于个人学习与记录，内容均为个人学习笔记，不构成正式文档或教学材料。如需使用、引用或转载，请先通过邮箱 **3201344892@qq.com** 联系我取得授权；**禁止将本仓库内容用于任何比赛、竞赛或类似活动**。详见 [NOTICE.md](NOTICE.md) 与 [LICENSE](LICENSE)。
+>
+> This repository is for personal study and note-taking only. All content is personal study notes, not official documentation or teaching material. Please contact **3201344892@qq.com** before using, quoting, or reposting any content. **Use in any competition, contest, or similar event is strictly prohibited.** See [NOTICE.md](NOTICE.md) and [LICENSE](LICENSE).
+
+---
+
 # LoComposition 复现：能量最小化 vs 步态先验（LEP vs LP）
 
 > 复现论文 *LoComposition: Terrain-Adaptive Energy-Efficient Quadruped Locomotion without Gait Priors*（arXiv 2606.15896, CoRL 2026）的核心消融：**同一个任务奖励下，把"步态先验"换成"能量最小化"，机器人会变成什么样。**
@@ -8,8 +18,8 @@
 
 这个仓库是我自己的**学习记录**——照着论文、官方代码和课程手册一行行读、一行行改出来的，用来证明"我确实亲手做过"，不是做产品。
 
-- **不要拿去赚钱**：不要用于付费代做、课程作业代写、打包售卖、收费培训或以任何形式收费转售（见 [LICENSE](LICENSE) 末尾的 Commons Clause 条款）。
-- **欢迎引用**：转载、教学、写文章、自己学着用都没问题，注明出处和本仓库链接即可。
+- **使用前先联系我**：如需使用、引用、转载或用于教学，请先通过邮箱 **3201344892@qq.com** 联系我取得许可（详见 [NOTICE.md](NOTICE.md)）。
+- **禁止用于比赛**：禁止将本仓库内容用于任何比赛、竞赛或类似活动。
 - **别人的东西不是我授权**：论文、官方代码、训练得到的视频与图片版权归原作者（Kordos 等 / CoRL 2026），中文翻译仅供学习。
 
 ## 30 秒看懂
@@ -202,5 +212,5 @@ tensorboard --logdir logs/
 
 ## 授权
 
-见 [LICENSE](LICENSE)：MIT + Commons Clause（禁止售卖/商用收费），论文原文与官方代码按其各自授权。
+见 [LICENSE](LICENSE) 与 [NOTICE.md](NOTICE.md)：原创内容保留所有权利，未经作者事先许可不得使用、复制、修改或分发，禁止用于任何比赛；论文原文、官方代码与训练得到的视频、图片版权归各自作者，按其各自授权。
 
